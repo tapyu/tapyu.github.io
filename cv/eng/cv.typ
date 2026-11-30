@@ -139,7 +139,17 @@
     university: "Aeronautics Institute of Technology (ITA)",
     info: (
       "Postdoctoral researcher in the Telecommunications area of the Graduate Program in Electronics and Computer Engineering (PGEEC), supervised by Prof. Dr. Felix Dieter Antreich.",
-      "Research scholarship from the Casimiro Montenegro Filho Foundation (FCMF) in the project \"Study of Artificial Intelligence (AI) techniques applied to different telecommunications environments\", funded by ANATEL."
+    ),
+    location: "São José dos Campos, Brazil",
+    start: "Apr 2026",
+    end: "Present"
+  ),
+  anatel2026: (
+    name: "Research scholar",
+    university: "National Telecom Agency (ANATEL)",
+    info: (
+      "Research scholarship from the Casimiro Montenegro Filho Foundation (FCMF) in the ITA–ANATEL project \"Study of Artificial Intelligence (AI) techniques applied to different telecommunications environments\", funded by ANATEL.",
+      "AI methods for spectrum monitoring on real ANATEL sensor data: blind emitter candidate generation, radio signal detection and radio technology classification in spectrograms."
     ),
     location: "São José dos Campos, Brazil",
     start: "Apr 2026",

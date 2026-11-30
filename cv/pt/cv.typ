@@ -142,7 +142,17 @@
     university: "Instituto Tecnológico de Aeronáutica (ITA)",
     info: (
       "Pesquisador de pós-doutorado na área de concentração de Telecomunicações do Programa de Pós-Graduação em Engenharia Eletrônica e Computação (PGEEC), sob supervisão do Prof. Dr. Felix Dieter Antreich.",
-      "Bolsista de pesquisa da Fundação Casimiro Montenegro Filho (FCMF) no projeto \"Estudo de técnicas de Inteligência Artificial (IA) aplicadas em diferentes ambientes de telecomunicações\", financiado pela ANATEL."
+    ),
+    location: "São José dos Campos, Brasil",
+    start: "abr 2026",
+    end: "atual"
+  ),
+  anatel2026: (
+    name: "Bolsista de pesquisa",
+    university: "Ag. Nac. de Telecomunicações (ANATEL)",
+    info: (
+      "Bolsista de pesquisa da Fundação Casimiro Montenegro Filho (FCMF) no projeto ITA–ANATEL \"Estudo de técnicas de Inteligência Artificial (IA) aplicadas em diferentes ambientes de telecomunicações\", financiado pela ANATEL.",
+      "Métodos de IA para monitoramento do espectro com dados reais de sensores da ANATEL: geração cega de candidatos a emissores, detecção de sinais de rádio e classificação de tecnologias de rádio em espectrogramas."
     ),
     location: "São José dos Campos, Brasil",
     start: "abr 2026",
