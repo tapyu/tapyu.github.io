@@ -724,7 +724,7 @@ Engenheiro qualificado com experiência acadêmica em Processamento de Sinais GN
     - Plataformas de rádio definido por software (SDR): USRP, HackRF, ADALM-PLUTO, RTL-SDR. Experiência com GNU Radio, aquisição automatizada de dados, processamento de sinais e aprendizado de máquina para aplicações de SDR.
 
 == Idiomas
-- Inglês: proficiência profissional (exames #link("https://github.com/tapyu/tapyu/blob/master/cv/Latex/figs/Toefl.pdf")[TOEFL iBT] e #link("https://github.com/tapyu/tapyu/blob/master/cv/Latex/figs/Cambridge\%20FCE.pdf")[Cambridge FCE]).
+- Inglês: proficiência profissional (exames #link("https://tapyu.github.io/cv/certificates/toefl-ibt.pdf")[TOEFL iBT] e #link("https://tapyu.github.io/cv/certificates/cambridge-fce.pdf")[Cambridge FCE]).
 - Português: língua materna.
 
 = Docência e Apoio

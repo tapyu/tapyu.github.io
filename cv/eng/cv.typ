@@ -722,7 +722,7 @@ Skilled Engineer with academic experience in GNSS Signal Processing and multidis
     - Software-defined radio (SDR) platforms: USRP, HackRF, ADALM-PLUTO, RTL-SDR. Experience with GNU Radio, automatized data acquisition, signal processing, and machine learning for SDR applications.
 
 == Languages
-- English: Professional working proficiency  (#link("https://github.com/tapyu/tapyu/blob/master/cv/Latex/figs/Toefl.pdf")[TOEFL IBT] and #link("https://github.com/tapyu/tapyu/blob/master/cv/Latex/figs/Cambridge\%20FCE.pdf")[Cambridge FCE] exams).
+- English: Professional working proficiency  (#link("https://tapyu.github.io/cv/certificates/toefl-ibt.pdf")[TOEFL IBT] and #link("https://tapyu.github.io/cv/certificates/cambridge-fce.pdf")[Cambridge FCE] exams).
 - Portuguese: Native speaker.
 
 = Teaching and support
